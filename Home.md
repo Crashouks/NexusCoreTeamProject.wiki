@@ -1,6 +1,8 @@
 <html>
 <body>
 
+---
+
 **NexusCore** is a game library web application with built-in cloud gaming support. It lets you browse and manage a game catalog through a web client, and stream games from a "real" Windows PC to a browser anywhere on the network (or across networks via Tailscale).
 
 ### Tech stack
