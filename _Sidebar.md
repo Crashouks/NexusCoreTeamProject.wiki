@@ -1,4 +1,3 @@
-### Pages
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Testing Modes](Testing-Modes)
